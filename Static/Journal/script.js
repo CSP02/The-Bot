@@ -1,5 +1,8 @@
 const svgNamespace = "http://www.w3.org/2000/svg";
 
+// const url = "http://localhost:3000";
+// const url = "https://u-journal.vercel.app";
+
 const graph = document.getElementById("graph");
 const graphWrapper = document.getElementById("graph_wrapper");
 
@@ -84,6 +87,12 @@ window.onload = () => {
         const habitName = document.getElementById("habit_name").value;
         createHabit(habitName);
     });
+
+    const slideButton = document.getElementById("slide_open");
+    slideButton.addEventListener("click", click => {
+        document.getElementById("habits_names").classList.toggle("close");
+        slideButton.getElementsByTagName("i")[0].classList.toggle("fa-chevron-right")
+    });
 }
 
 function updateDataSet() {
@@ -98,7 +107,7 @@ function updateDataSet() {
 }
 
 async function sendChecks(habitsData) {
-    const res = await fetch(`https://u-journal.vercel.app/api/store_journal`, {
+    const res = await fetch(`/api/store_journal`, {
         method: "POST",
         mode: "cors",
         body: new Blob([JSON.stringify(habitsData)], {
@@ -110,7 +119,7 @@ async function sendChecks(habitsData) {
 }
 
 async function updateHabits() {
-    const res = await fetch(`https://u-journal.vercel.app/api/get_habits?uid=${JSON.parse(window.localStorage.getItem("user"))._id}`, {
+    const res = await fetch(`/api/get_habits?uid=${JSON.parse(window.localStorage.getItem("user"))._id}`, {
         method: "GET",
         mode: "cors"
     });
@@ -143,7 +152,7 @@ function refreshUser() {
 
 async function createHabit(habit) {
     const user = JSON.parse(window.localStorage.getItem("user"));
-    await fetch("https://u-journal.vercel.app/api/create_habit", {
+    await fetch("/api/create_habit", {
         method: "POST",
         mode: "cors",
         body: new Blob([JSON.stringify({

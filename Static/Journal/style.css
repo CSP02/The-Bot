@@ -135,6 +135,7 @@ input[type=checkbox] {
     width: 100dvw;
     margin: 0;
     padding: 0;
+    z-index: 999;
 }
 
 #nav {
@@ -213,11 +214,24 @@ input[type=checkbox] {
     background-color: rgb(158, 255, 174);
 }
 
+#slide_open {
+    display: none;
+}
+
 #habits_names {
     display: flex;
     flex-direction: column;
     height: 100%;
-    min-width: 15dvw;
+    width: 0dvw;
+    overflow: hidden;
+}
+
+#habits_names.open {
+    min-width: 70dvw;
+}
+
+#habits_names.close {
+    min-width: 0dvw;
 }
 
 #habits_names li {
@@ -288,7 +302,7 @@ input[type=checkbox] {
     border-radius: .5rem;
 }
 
-footer{
+footer {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -341,6 +355,17 @@ a:hover {
         width: calc(100dvw - 2rem);
     }
 
+    #slide_open {
+        display: flex;
+
+        background-color: #292929;
+        border: none;
+        border-radius: .5rem;
+        padding: .7rem;
+        color: #c9c9c9;
+        position: absolute;
+    }
+
     #growth_graph_wrapper,
     #growth_graph {
         flex-direction: column;
@@ -350,5 +375,9 @@ a:hover {
 
     #growth_graph {
         width: calc(100dvw - 6rem);
+    }
+
+    #habit_names {
+        min-width: 70dvw;
     }
 }
