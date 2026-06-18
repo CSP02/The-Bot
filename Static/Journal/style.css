@@ -1,0 +1,306 @@
+/*
+* * static elements
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+
+    width: fit-content;
+
+    transition: .2s ease-in-out;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+
+    background-color: #1e1e1e;
+    color: #e2e2e2;
+    font-family: "Elms Sans", sans-serif;
+
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: #e2e2e2;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+}
+
+path {
+    stroke: #ffffff05;
+    stroke-width: 2px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+path.axis {
+    stroke: rgb(227, 227, 227);
+    stroke-width: 3px;
+}
+
+path#graph {
+    stroke: #0A84FF;
+    stroke-width: 2px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+svg circle {
+    stroke: #24B1B1;
+    stroke-width: 2px;
+    opacity: 0;
+    animation: fade 5s linear forwards;
+}
+
+svg text {
+    fill: rgb(122 255 207);
+    transform: rotateX(180deg);
+}
+
+ul {
+    list-style-type: none;
+}
+
+ul li {
+    padding: .5rem;
+    height: fit-content;
+}
+
+button:hover {
+    cursor: pointer;
+    opacity: .5;
+}
+
+input[type=checkbox] {
+    display: flex;
+    height: 25px;
+    width: 25px;
+}
+
+/**
+* * ids styling
+*/
+
+#habit_name_window {
+    height: 100dvh;
+    width: calc(100dvw - 1rem);
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(18px);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+}
+
+#habit_name_window.close {
+    display: none;
+}
+
+#habit_name_window.open {
+    display: flex;
+}
+
+#card {
+    display: flex;
+    flex-direction: column;
+}
+
+#card * {
+    padding: .3rem;
+    margin: .2rem;
+    border-radius: 5rem;
+    border: none;
+}
+
+#card button {
+    border-top-left-radius: 5rem;
+    border-top-right-radius: 5rem;
+    border-bottom-left-radius: 5rem;
+    border-bottom-right-radius: 5rem;
+
+    border: none;
+    padding: .5rem;
+}
+
+#nav {
+    display: flex;
+    height: fit-content;
+    width: 50dvw;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(35, 35, 35, 0.5);
+    backdrop-filter: blur(8px);
+    padding: .5rem;
+    margin: .5rem;
+    border-top-left-radius: 5rem;
+    border-top-right-radius: 5rem;
+    border-bottom-left-radius: 5rem;
+    border-bottom-right-radius: 5rem;
+    box-shadow: #191919 0px 3px 2px 0px;
+    position: fixed;
+    top: 0;
+    left: calc(50% - 25dvw);
+}
+
+#nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: .2rem;
+    padding: .5rem;
+}
+
+#nav ul li {
+    padding: .3rem;
+    margin: .3rem;
+}
+
+#acc {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+}
+
+#avatar {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin: 0;
+    padding: 0;
+}
+
+#login {
+    height: 50px;
+    width: 50px;
+    background-color: transparent;
+    border: none;
+    color: #e2e2e2;
+
+    padding: .5rem;
+}
+
+#add_new_habit,
+#save {
+    border-top-left-radius: 5rem;
+    border-top-right-radius: 5rem;
+    border-bottom-left-radius: 5rem;
+    border-bottom-right-radius: 5rem;
+
+    padding: .5rem;
+    border: none;
+}
+
+#add_new_habit {
+    background-color: rgb(145, 182, 255);
+}
+
+#save {
+    background-color: rgb(158, 255, 174);
+}
+
+#habits_names {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 15dvw;
+}
+
+#habits_names li {
+    height: 25px;
+    display: flex;
+    align-items: center;
+}
+
+#main {
+    margin-top: 15dvh;
+    padding: .5rem 5rem;
+}
+
+#graph {
+    stroke-dasharray: 2700;
+    stroke-dashoffset: 2700;
+    animation: dash 5s linear forwards, fill_fade 5s linear 5s forwards;
+}
+
+#habits {
+    width: calc(100dvw - 10rem);
+}
+
+#habit_holder {
+    display: flex;
+    width: calc(100dvw - 10rem);
+    max-height: 80dvh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+#journal_holder {
+    width: 100dvw;
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    height: 100dvh;
+}
+
+.empty_journal {
+    height: 50dvh;
+    width: 50dvh;
+}
+
+#growth_graph_wrapper {
+    display: flex;
+    width: calc(100dvw - 13rem);
+    margin: 1.5rem 0;
+
+    background-color: #141414;
+    border-radius: .5rem;
+    box-shadow: black 0px 1px 5px;
+}
+
+#growth_graph {
+    padding: 1.5rem;
+}
+
+#growth_analysis {
+    padding: 1.5rem;
+}
+
+.streak {
+    min-width: 2dvw;
+    padding: .1rem 0.5rem;
+    margin: .3rem;
+    background-color: #343434;
+    border-radius: .5rem;
+}
+
+@keyframes dash {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+@keyframes fade {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fill_fade {
+    to {
+        fill: rgba(10, 132, 255, 0.15);
+    }
+}
+
+/*
+* interacted styling
+*/
+a:hover {
+    border-bottom: 1px solid rgb(255, 209, 122);
+}

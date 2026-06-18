@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://accounts.google.com/gsi/client" async></script>
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <div id="login_google">
+    <h2 style="display: flex;align-items: center;"><img style="height: 50px;"
+        src="../resources/UJournal_logo_transparent.png" alt="" srcset="" class="logo">UJournal</h2>
+    <h3>Login with google</h3>
+    <div id="g_id_onload" data-client_id="442165367913-qadtkrk4issltq81a28gptsdk789o5uf.apps.googleusercontent.com"
+      data-context="signin" data-ux_mode="popup" data-callback="handleCredentialResponse" data-itp_support="true">
+    </div>
+
+    <div class="g_id_signin" data-type="standard" data-shape="pill" data-theme="outline" data-text="signin_with"
+      data-size="large" data-logo_alignment="left">
+    </div>
+  </div>
+
+  <svg width="100%" height="100%" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+
+    <defs>
+      <style>
+        .doodle {
+          fill: none;
+          stroke: #b79df7;
+          stroke-width: 3;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+          opacity: .4;
+
+          stroke-dasharray: 1200;
+          stroke-dashoffset: 1200;
+
+          animation:
+            draw 8s linear infinite,
+            fade 8s ease-in-out infinite;
+        }
+
+        .slow {
+          animation-duration: 12s, 12s;
+        }
+
+        .fast {
+          animation-duration: 6s, 6s;
+        }
+
+        @keyframes draw {
+          0% {
+            stroke-dashoffset: 1200;
+          }
+
+          60% {
+            stroke-dashoffset: 0;
+          }
+
+          100% {
+            stroke-dashoffset: 0;
+          }
+        }
+
+        @keyframes fade {
+
+          0%,
+          100% {
+            opacity: .15;
+          }
+
+          50% {
+            opacity: .45;
+          }
+        }
+
+        .float {
+          animation:
+            drift 18s ease-in-out infinite;
+        }
+
+        @keyframes drift {
+
+          0%,
+          100% {
+            transform: translateY(0px);
+          }
+
+          50% {
+            transform: translateY(-18px);
+          }
+        }
+      </style>
+    </defs>
+
+    <!-- Notebook -->
+    <g class="float">
+      <path class="doodle" d="M250 180
+             h170
+             a15 15 0 0 1 15 15
+             v220
+             a15 15 0 0 1 -15 15
+             h-170
+             a15 15 0 0 1 -15 -15
+             v-220
+             a15 15 0 0 1 15 -15" />
+
+      <path class="doodle" d="M290 180 v250" />
+
+      <path class="doodle" d="M320 240 h80
+             M320 280 h60
+             M320 320 h90" />
+    </g>
+
+    <!-- Pen -->
+    <g class="float">
+      <path class="doodle slow" d="M1450 220
+             L1600 370
+             L1570 400
+             L1420 250
+             Z" />
+
+      <path class="doodle slow" d="M1420 250
+             L1390 280" />
+    </g>
+
+    <!-- Heart -->
+    <path class="doodle fast" d="M700 250
+           C700 200 770 200 770 250
+           C770 200 840 200 840 250
+           C840 320 770 360 770 360
+           C770 360 700 320 700 250 Z" />
+
+    <!-- Leaf -->
+    <path class="doodle" d="M1450 700
+           C1520 600 1620 600 1680 700
+           C1620 800 1520 800 1450 700 Z" />
+
+    <path class="doodle" d="M1565 625
+           L1565 775" />
+
+    <!-- Star -->
+    <path class="doodle fast" d="M1050 180
+           L1065 220
+           L1105 235
+           L1065 250
+           L1050 290
+           L1035 250
+           L995 235
+           L1035 220
+           Z" />
+
+    <!-- Coffee cup -->
+    <g class="float">
+      <path class="doodle slow" d="M500 720
+             h110
+             v80
+             a25 25 0 0 1 -25 25
+             h-60
+             a25 25 0 0 1 -25 -25
+             z" />
+
+      <path class="doodle slow" d="M610 735
+             q40 5 40 35
+             q0 30 -40 35" />
+
+      <path class="doodle slow" d="M530 650
+             q-15 25 0 50" />
+
+      <path class="doodle slow" d="M570 650
+             q-15 25 0 50" />
+    </g>
+
+    <!-- Tiny sparkles -->
+    <path class="doodle fast" d="M1200 820
+           L1200 870
+           M1175 845
+           L1225 845" />
+
+    <path class="doodle fast" d="M300 880
+           L300 930
+           M275 905
+           L325 905" />
+
+    <path class="doodle fast" d="M1700 850
+           L1700 900
+           M1675 875
+           L1725 875" />
+
+  </svg>
+</body>
+
+</html>

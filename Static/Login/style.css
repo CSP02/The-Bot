@@ -1,0 +1,28 @@
+body {
+    font-family: "Elms Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    width: 100dvw;
+    height: 100dvh;
+
+    background-color: rgb(33, 33, 33);
+}
+
+#login_google {
+    height: 400px;
+    width: 300px;
+    border-radius: .5rem;
+    background-color: rgba(29, 29, 29, 0.49);
+    backdrop-filter: blur(8px);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: black 0px 0px 10px;
+    position: absolute;
+}

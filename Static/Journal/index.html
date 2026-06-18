@@ -1,0 +1,169 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UJournal</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="../resources/UJournal_favicon_transparent.ico" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Playwrite+GB+S+Guides:ital@0;1&family=Playwrite+NZ+Basic:wght@100..400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div id="habit_name_window" class="close">
+        <div id="card">
+            <h2>Add a new habit to journal: </h2>
+            <div style="display: flex;">
+                <label for="habit name">Habit Name: </label>
+                <input type="text" name="habit name" id="habit_name" />
+            </div>
+            <div>
+                <button id="cancel_add">Cancel</button>
+                <button id="add_habit">Add</button>
+            </div>
+        </div>
+    </div>
+    <nav id="nav">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+        <button id="acc"><img src="" alt="" id="avatar"></button>
+        <button id="login"><i class="fa-solid fa-arrow-right-to-bracket"></i></button>
+    </nav>
+
+    <section id="main">
+        <section id="habits">
+            <div id="controls_holder">
+                <button id="add_new_habit">
+                    Add new habit <i class="fa-solid fa-plus"></i>
+                </button>
+                <button id="save">save <i class="fa-solid fa-floppy-disk"></i></button>
+            </div>
+            <div id="habit_holder">
+                <ul id="habits_names"></ul>
+                <hr style="border: 1px solid #393939;margin: 0.5rem;">
+                <div id="journal_holder" class="empty_journal">
+                </div>
+            </div>
+        </section>
+
+        <div id="growth_graph_wrapper">
+            <section id="growth_graph">
+                <h2>Your growth: </h2>
+                <svg id="graph_wrapper" height="350" width="970" xmlns="http://www.w3.org/2000/svg"
+                    style="transform: rotateX(180deg);margin-top: 1.5rem;">
+                    <path class="axis" d="M 30 30 L 930 30" stroke="grey" />
+                    <path class="axis" d="M 30 30 L 30 340" stroke="grey" />
+                    <path id="graph" d="M 30 30" fill="transparent"></path>
+                    <path d="M 30 350 L 30 20" />
+                    <path d="M 60 350 L 60 20" />
+                    <path d="M 90 350 L 90 20" />
+                    <path d="M 120 350 L 120 20" />
+                    <path d="M 150 350 L 150 20" />
+                    <path d="M 180 350 L 180 20" />
+                    <path d="M 210 350 L 210 20" />
+                    <path d="M 240 350 L 240 20" />
+                    <path d="M 270 350 L 270 20" />
+                    <path d="M 300 350 L 300 20" />
+                    <path d="M 330 350 L 330 20" />
+                    <path d="M 360 350 L 360 20" />
+                    <path d="M 390 350 L 390 20" />
+                    <path d="M 420 350 L 420 20" />
+                    <path d="M 450 350 L 450 20" />
+                    <path d="M 480 350 L 480 20" />
+                    <path d="M 510 350 L 510 20" />
+                    <path d="M 540 350 L 540 20" />
+                    <path d="M 570 350 L 570 20" />
+                    <path d="M 600 350 L 600 20" />
+                    <path d="M 630 350 L 630 20" />
+                    <path d="M 660 350 L 660 20" />
+                    <path d="M 690 350 L 690 20" />
+                    <path d="M 720 350 L 720 20" />
+                    <path d="M 750 350 L 750 20" />
+                    <path d="M 780 350 L 780 20" />
+                    <path d="M 810 350 L 810 20" />
+                    <path d="M 840 350 L 840 20" />
+                    <path d="M 870 350 L 870 20" />
+                    <path d="M 900 350 L 900 20" />
+                    <path d="M 930 350 L 930 20" />
+                    <text x="19" y="-5">0</text>
+                    <text x="49" y="-5">1</text>
+                    <text x="79" y="-5">2</text>
+                    <text x="109" y="-5">3</text>
+                    <text x="139" y="-5">4</text>
+                    <text x="169" y="-5">5</text>
+                    <text x="199" y="-5">6</text>
+                    <text x="229" y="-5">7</text>
+                    <text x="259" y="-5">8</text>
+                    <text x="289" y="-5">9</text>
+                    <text x="319" y="-5">10</text>
+                    <text x="349" y="-5">11</text>
+                    <text x="379" y="-5">12</text>
+                    <text x="409" y="-5">13</text>
+                    <text x="439" y="-5">14</text>
+                    <text x="469" y="-5">15</text>
+                    <text x="499" y="-5">16</text>
+                    <text x="529" y="-5">17</text>
+                    <text x="559" y="-5">18</text>
+                    <text x="589" y="-5">19</text>
+                    <text x="619" y="-5">20</text>
+                    <text x="649" y="-5">21</text>
+                    <text x="679" y="-5">22</text>
+                    <text x="709" y="-5">23</text>
+                    <text x="739" y="-5">24</text>
+                    <text x="769" y="-5">25</text>
+                    <text x="799" y="-5">26</text>
+                    <text x="829" y="-5">27</text>
+                    <text x="859" y="-5">28</text>
+                    <text x="889" y="-5">29</text>
+                    <text x="919" y="-5">30</text>
+
+
+                    <path d="M 950 30 L 15 30" />
+                    <path d="M 950 60 L 15 60" />
+                    <path d="M 950 90 L 15 90" />
+                    <path d="M 950 120 L 15 120" />
+                    <path d="M 950 150 L 15 150" />
+                    <path d="M 950 180 L 15 180" />
+                    <path d="M 950 210 L 15 210" />
+                    <path d="M 950 240 L 15 240" />
+                    <path d="M 950 270 L 15 270" />
+                    <path d="M 950 300 L 15 300" />
+                    <path d="M 950 330 L 15 330" />
+                    <text x="0" y="-37">00</text>
+                    <text x="0" y="-67">10</text>
+                    <text x="0" y="-97">20</text>
+                    <text x="0" y="-127">30</text>
+                    <text x="0" y="-157">40</text>
+                    <text x="0" y="-187">50</text>
+                    <text x="0" y="-217">60</text>
+                    <text x="0" y="-247">70</text>
+                    <text x="0" y="-277">80</text>
+                    <text x="0" y="-307">90</text>
+                    <text x="0" y="-337">100</text>
+                </svg>
+            </section>
+            <section id="growth_analysis">
+                <h3>
+                    Here is the data of growth in 30 days:
+                </h3>
+            </section>
+        </div>
+    </section>
+
+    <script src="script.js" type="module"></script>
+</body>
+
+</html>
