@@ -98,7 +98,7 @@ function updateDataSet() {
 }
 
 async function sendChecks(habitsData) {
-    const res = await fetch(`http://localhost:3000/api/store_journal`, {
+    const res = await fetch(`https://u-journal.vercel.app/api/store_journal`, {
         method: "POST",
         mode: "cors",
         body: new Blob([JSON.stringify(habitsData)], {
@@ -110,7 +110,7 @@ async function sendChecks(habitsData) {
 }
 
 async function updateHabits() {
-    const res = await fetch(`http://localhost:3000/api/get_habits?uid=${JSON.parse(window.localStorage.getItem("user"))._id}`, {
+    const res = await fetch(`https://u-journal.vercel.app/api/get_habits?uid=${JSON.parse(window.localStorage.getItem("user"))._id}`, {
         method: "GET",
         mode: "cors"
     });
@@ -143,7 +143,7 @@ function refreshUser() {
 
 async function createHabit(habit) {
     const user = JSON.parse(window.localStorage.getItem("user"));
-    await fetch("http://localhost:3000/api/create_habit", {
+    await fetch("https://u-journal.vercel.app/api/create_habit", {
         method: "POST",
         mode: "cors",
         body: new Blob([JSON.stringify({

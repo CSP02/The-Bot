@@ -33,7 +33,7 @@ class User {
     email;
 
     async signUp() {
-        const res = await fetch("http://localhost:3000/api/signup", {
+        const res = await fetch("https://u-journal.vercel.app/api/signup", {
             method: "POST",
             mode: "cors",
             body: new Blob([JSON.stringify(this)], {
@@ -43,12 +43,12 @@ class User {
 
         if (await res.json().success) {
             window.localStorage.setItem("user", JSON.stringify(await res.json().user));
-            location = "http://localhost:3000/Journal/";
+            location = "https://u-journal.vercel.app/Journal/";
         }
     }
 
     async findUser() {
-        return await fetch("http://localhost:3000/api/search_user", {
+        return await fetch("https://u-journal.vercel.app/api/search_user", {
             method: "POST",
             mode: "cors",
             body: new Blob([JSON.stringify(this)], {
@@ -64,6 +64,6 @@ class User {
     login(user) {
         window.localStorage.setItem("user", JSON.stringify(user));
 
-        location = "http://localhost:3000/Journal/";
+        location = "https://u-journal.vercel.app/Journal/";
     }
 }
