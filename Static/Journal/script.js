@@ -81,6 +81,7 @@ window.onload = () => {
     const habitsHeadingHolder = document.getElementById("habits_names");
 
     habitHeading.innerText = "Habit Name";
+    habitHeading.style = "    width: calc(100% - 1rem);display: flex;justify-content: center;"
     habitsHeadingHolder.appendChild(habitHeading);
 
     addHabit.addEventListener("click", add => {

@@ -271,6 +271,12 @@ input[type=checkbox] {
     height: 100dvh;
 }
 
+#journal_holder ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .empty_journal {
     height: 50dvh;
     width: 50dvh;
