@@ -8,8 +8,8 @@ body {
     padding: 0;
     width: 100dvw;
     height: 100dvh;
-
     background-color: rgb(33, 33, 33);
+    background-image: url("../resources/svgviewer-output.svg");
 }
 
 #login_google {
