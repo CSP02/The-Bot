@@ -222,16 +222,8 @@ input[type=checkbox] {
     display: flex;
     flex-direction: column;
     height: 100%;
-    width: 0dvw;
+    width: 30dvw;
     overflow: hidden;
-}
-
-#habits_names.open {
-    min-width: 70dvw;
-}
-
-#habits_names.close {
-    min-width: 0dvw;
 }
 
 #habits_names li {
@@ -383,7 +375,19 @@ a:hover {
         width: calc(100dvw - 6rem);
     }
 
-    #habit_names {
+    #habits_names {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        width: 0dvw;
+        overflow: hidden;
+    }
+
+    #habits_names.open {
         min-width: 70dvw;
+    }
+
+    #habits_names.close {
+        min-width: 0dvw;
     }
 }
