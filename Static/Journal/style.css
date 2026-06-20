@@ -9,6 +9,8 @@
     width: fit-content;
 
     transition: .2s ease-in-out;
+
+    /* outline: 1px solid red; */
 }
 
 body {
@@ -19,6 +21,7 @@ body {
     background-color: #1e1e1e;
     color: #e2e2e2;
     font-family: "Elms Sans", sans-serif;
+    scroll-behavior: smooth;
 
     margin: 0;
     padding: 0;
@@ -390,4 +393,19 @@ a:hover {
     #habits_names.close {
         min-width: 0dvw;
     }
+}
+
+body::-webkit-scrollbar{
+    display: none;
+}
+
+
+#habit_holder::-webkit-scrollbar{
+    width: .3rem;
+    background-color: transparent;
+}
+
+#habit_holder::-webkit-scrollbar-thumb{
+    background-color: #2e2e2e;
+    border-radius: .5rem;
 }
