@@ -6,7 +6,7 @@ module.exports = {
 
     run(Discord, client) { //? function to run when this event is triggered
         client.user.setActivity( //? Settings client activity
-            "Testing the bot",{
+            "Moderating your server",{
                 type: ActivityType.Playing,
             }            
         );
