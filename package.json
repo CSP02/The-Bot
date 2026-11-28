@@ -1,11 +1,11 @@
 {
   "dependencies": {
-    "cheerio": "^1.0.0-rc.12",
-    "discord.js": "^14.15.3",
-    "dotenv": "^16.4.5",
-    "express": "^4.19.2",
-    "katex": "^0.16.11",
-    "mongoose": "^8.5.2",
-    "puppeteer-core": "^22.15.0"
+    "cheerio": "^1.2.0",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "katex": "^0.19.1",
+    "mongoose": "^9.13.1",
+    "puppeteer-core": "^25.19.0"
   }
 }

@@ -56,7 +56,7 @@ module.exports = {
             replies[0] = `${emote}`;
             replies[1] = `The What ${emote}`;
 
-            const answer = Math.floor(Math.random() * replieslength);
+            const answer = Math.floor(Math.random() * replies.length);
             embed.addFields([
                 { name: 'Question:', value: question },
                 { name: 'Answer:', value: replies[answer] }
