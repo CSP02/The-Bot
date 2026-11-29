@@ -18,19 +18,31 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link href="https://cdn.jsdelivr.net/gh/CSP02/vanbUI@latest/vanbUI/vanbUI.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/gh/CSP02/vanbUI@main/vanbUI/vanbJS.js"></script>
 </head>
 
 <body>
     <div id="habit_name_window" class="close">
         <div id="card">
             <h2>Add a new habit to journal: </h2>
-            <div style="display: flex;">
-                <label for="habit name">Habit Name: </label>
-                <input type="text" name="habit name" id="habit_name" />
+            <div style="display: flex; flex-direction: column;">
+                <label for="habit_name">Habit Name: </label>
+                <input name="habit_name" type="text" vanb="true" variant="input" id="habit_name" placeholder="Habit name">
+                <!-- <input type="text" name="habit name" id="habit_name" /> -->
             </div>
-            <div>
-                <button id="cancel_add">Cancel</button>
-                <button id="add_habit">Add</button>
+            <!-- <ButtonGroup>
+                <button id="cancel_add" vanb="true" variant="ghost">Cancel</button>
+                <button id="add_habit" vanb="true" variant="outline">Add</button>
+            </ButtonGroup> -->
+            <div style="display: flex; justify-content: space-between; width: 100%;">
+                <button id="cancel_add" vanb="true" variant="ghost">Cancel</button>
+                <button id="add_habit" vanb="true" variant="outline">Add</button>
             </div>
         </div>
     </div>
@@ -47,12 +59,14 @@
 
     <section id="main">
         <section id="habits">
-            <div id="controls_holder">
-                <button id="add_new_habit">
+            <ButtonGroup>
+            <!-- <div id="controls_holder"> -->
+                <button id="add_new_habit" vanb="true" variant="primary">
                     Add new habit <i class="fa-solid fa-plus"></i>
                 </button>
-                <button id="save">save <i class="fa-solid fa-floppy-disk"></i></button>
-            </div>
+                <button id="save" vanb="true" variant="success">save <i class="fa-solid fa-floppy-disk"></i></button>
+            <!-- </div> -->
+             </ButtonGroup>
             <div id="habit_holder">
                 <button id="slide_open"><i class="fa-solid fa-chevron-left"></i></button>
                 <ul id="habits_names" class="open"></ul>

@@ -73,20 +73,31 @@ ul li {
     height: fit-content;
 }
 
-button:hover {
+/* button:hover {
     cursor: pointer;
     opacity: .5;
-}
+} */
 
-input[type=checkbox] {
+/* input[type=checkbox] {
     display: flex;
     height: 25px;
     width: 25px;
-}
+} */
 
 /**
 * * ids styling
 */
+
+#habit_name{
+    padding: .5rem;
+}
+
+#card{
+    background-color: #1e1e1e;
+    padding: 1.7rem;
+    border-radius: .5rem;
+}
+
 
 #habit_name_window {
     height: 100dvh;
@@ -112,14 +123,18 @@ input[type=checkbox] {
     flex-direction: column;
 }
 
-#card * {
-    padding: .3rem;
-    margin: .2rem;
-    border-radius: 5rem;
-    border: none;
+#card h2{
+    margin: 0 0 .5rem 0;
 }
 
-#card button {
+/* #card * { */
+    /* padding: .3rem; */
+    /* margin: .2rem; */
+    /* border-radius: 5rem; */
+    /* border: none; */
+/* } */
+
+/* #card button {
     border-top-left-radius: 5rem;
     border-top-right-radius: 5rem;
     border-bottom-left-radius: 5rem;
@@ -127,7 +142,7 @@ input[type=checkbox] {
 
     border: none;
     padding: .5rem;
-}
+} */
 
 #nav_wrapper {
     display: flex;
@@ -170,7 +185,7 @@ input[type=checkbox] {
     margin: .3rem;
 }
 
-#acc {
+/* #acc {
     height: 50px;
     width: 50px;
     border-radius: 50%;
@@ -178,7 +193,7 @@ input[type=checkbox] {
     padding: 0;
     border: none;
     outline: none;
-}
+} */
 
 #avatar {
     height: 50px;
@@ -198,7 +213,7 @@ input[type=checkbox] {
     padding: .5rem;
 }
 
-#add_new_habit,
+/* #add_new_habit,
 #save {
     border-top-left-radius: 5rem;
     border-top-right-radius: 5rem;
@@ -207,15 +222,15 @@ input[type=checkbox] {
 
     padding: .5rem;
     border: none;
-}
+} */
 
-#add_new_habit {
+/* #add_new_habit {
     background-color: rgb(145, 182, 255);
 }
 
 #save {
     background-color: rgb(158, 255, 174);
-}
+} */
 
 #slide_open {
     display: none;
@@ -227,6 +242,7 @@ input[type=checkbox] {
     height: 100%;
     width: 30dvw;
     overflow: hidden;
+    gap: .3rem;
 }
 
 #habits_names li {
@@ -365,6 +381,7 @@ a:hover {
         padding: .7rem;
         color: #c9c9c9;
         position: absolute;
+        z-index: 999;
     }
 
     #growth_graph_wrapper,

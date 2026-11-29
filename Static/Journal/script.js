@@ -201,7 +201,15 @@ function addHabitToPage(habitDetails) {
         checkBox.type = "checkbox";
         checkBox.setAttribute("data-habit-id", habitId);
         checkBox.setAttribute("data-day", i);
+        checkBox.id = habitId + i;
+        checkBox.name = habitId + i;
+        checkBox.setAttribute("vanb", "true");
+        checkBox.setAttribute("variant", "checkbox");
         checkBoxHolder.appendChild(checkBox);
+
+        const labelCB = document.createElement("label");
+        labelCB.setAttribute("for", habitId + i)
+        checkBoxHolder.appendChild(labelCB)
 
         dayUl.appendChild(checkBoxHolder);
         journalHolder.appendChild(dayUl);
