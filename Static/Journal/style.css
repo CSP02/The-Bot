@@ -73,17 +73,6 @@ ul li {
     height: fit-content;
 }
 
-/* button:hover {
-    cursor: pointer;
-    opacity: .5;
-} */
-
-/* input[type=checkbox] {
-    display: flex;
-    height: 25px;
-    width: 25px;
-} */
-
 /**
 * * ids styling
 */
@@ -127,23 +116,6 @@ ul li {
     margin: 0 0 .5rem 0;
 }
 
-/* #card * { */
-    /* padding: .3rem; */
-    /* margin: .2rem; */
-    /* border-radius: 5rem; */
-    /* border: none; */
-/* } */
-
-/* #card button {
-    border-top-left-radius: 5rem;
-    border-top-right-radius: 5rem;
-    border-bottom-left-radius: 5rem;
-    border-bottom-right-radius: 5rem;
-
-    border: none;
-    padding: .5rem;
-} */
-
 #nav_wrapper {
     display: flex;
     align-items: center;
@@ -185,16 +157,6 @@ ul li {
     margin: .3rem;
 }
 
-/* #acc {
-    height: 50px;
-    width: 50px;
-    border-radius: 50%;
-    margin: 0;
-    padding: 0;
-    border: none;
-    outline: none;
-} */
-
 #avatar {
     height: 50px;
     width: 50px;
@@ -212,25 +174,6 @@ ul li {
 
     padding: .5rem;
 }
-
-/* #add_new_habit,
-#save {
-    border-top-left-radius: 5rem;
-    border-top-right-radius: 5rem;
-    border-bottom-left-radius: 5rem;
-    border-bottom-right-radius: 5rem;
-
-    padding: .5rem;
-    border: none;
-} */
-
-/* #add_new_habit {
-    background-color: rgb(145, 182, 255);
-}
-
-#save {
-    background-color: rgb(158, 255, 174);
-} */
 
 #slide_open {
     display: none;
@@ -358,8 +301,9 @@ a:hover {
 
 @media screen and (max-width: 800px) {
     #nav {
-        width: 80dvw;
-        left: 40dvw;
+        border-radius: 0;
+        margin: 0;
+        width: 100dvw;
     }
 
     #main {
